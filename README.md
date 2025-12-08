@@ -13,8 +13,9 @@ In deze opdracht heb ik met JavaScript en een canvas een digitale kerstkaart gem
 
 ## Demo
 
-![schermopname-2025-12-08-om-100107-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e9497e39-420f-4d50-8469-edd0d4c9ddd6)
+![Schermopname2025-12-08om10 46 15-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/59a6127d-f325-4914-8efb-f85b68c93c46)
+
 
 ## Code
-<img width="177" height="755" alt="Scherm­afbeelding 2025-12-08 om 10 22 55" src="https://github.com/user-attachments/assets/d5747b67-f3a0-4816-beae-7f4bcd175ed4" />
 
+[main.js](https://github.com/user-attachments/files/24029272/main.js)
