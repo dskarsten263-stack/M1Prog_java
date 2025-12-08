@@ -12,7 +12,8 @@ In deze opdracht heb ik met JavaScript en een canvas een digitale kerstkaart gem
 - Creatief tekenen met code
 
 ## Demo
-![schermopname-2025-12-08-om-100107-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/da8a6b55-b551-4ac7-8a95-8170dbfd37e9)
+
+![schermopname-2025-12-08-om-100107-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e9497e39-420f-4d50-8469-edd0d4c9ddd6)
 
 ## Code
 <img width="177" height="755" alt="Scherm­afbeelding 2025-12-08 om 10 22 55" src="https://github.com/user-attachments/assets/d5747b67-f3a0-4816-beae-7f4bcd175ed4" />
